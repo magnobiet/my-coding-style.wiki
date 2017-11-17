@@ -78,6 +78,14 @@ wget -c https://raw.githubusercontent.com/magnobiet/my-coding-style/master/.gitm
 git config --global commit.template ~/.gitmessage
 ```
 
+## Global .gitignore
+
+```bash
+cd ~
+wget -c https://www.gitignore.io/api/windows,linux,macos,archives -O .gitignore_global
+git config --global core.excludesfile ~/.gitignore_global
+```
+
 ## References
 
 - http://nvie.com/posts/a-successful-git-branching-model/
