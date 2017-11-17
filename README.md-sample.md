@@ -1,0 +1,1 @@
+[README.md sample by Hive](https://github.com/wearehive/project-guidelines/blob/master/README.sample.md)
