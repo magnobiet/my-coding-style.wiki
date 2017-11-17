@@ -1,5 +1,3 @@
-# Git styleguide
-
 ## Branch
 
 ![gitflow](http://nvie.com/img/git-model@2x.png)
