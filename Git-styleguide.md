@@ -49,6 +49,8 @@ Uses the imperative, present tense: "change" not "changed" nor "changes".
 
 #### Message `<footer>`
 
+
+
 ##### Referencing issues
 
 - https://help.github.com/articles/autolinked-references-and-urls/
@@ -66,6 +68,14 @@ New features in this release
 
 ```bash
 git log <LAST_RELEASE> HEAD --grep feat
+```
+
+## Message template
+
+```bash
+cd ~
+wget -c https://raw.githubusercontent.com/magnobiet/my-coding-style/master/.gitmessage
+git config --global commit.template ~/.gitmessage
 ```
 
 ## References
