@@ -1,6 +1,6 @@
 ## Branch
 
-![gitflow](http://nvie.com/img/git-model@2x.png)
+[![gitflow](http://nvie.com/img/git-model@2x.png)](http://nvie.com/posts/a-successful-git-branching-model/)
 
 ## Commit
 
