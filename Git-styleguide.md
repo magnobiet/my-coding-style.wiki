@@ -88,6 +88,7 @@ git config --global core.excludesfile ~/.gitignore_global
 
 ## References
 
+- https://github.com/thoughtbot/guides/tree/master/protocol/git
 - http://nvie.com/posts/a-successful-git-branching-model/
 - https://github.com/petervanderdoes/gitflow-avh
 - http://semver.org/
