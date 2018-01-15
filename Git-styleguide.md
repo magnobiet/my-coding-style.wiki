@@ -21,27 +21,27 @@
 
 #### `<type>` values
 
-| Commit type                 | Emoji                                        |
-| --------------------------- | -------------------------------------------- |
-| Initial Commit              | :tada: Party Popper                          |
-| Version Tag                 | :bookmark: Bookmark                          |
-| New Feature (feat)          | :sparkles: Sparkles                          |
-| Bugfix (fix)                | :bug: Bug                                    |
-| Security Fix                | :lock: Lock                                  |
-| Metadata                    | :card_index: Card Index                      |
-| Refactoring (refactor)      | :recycle: Black Universal Recycling Symbol   |
-| Documentation (docs)        | :books: Books                                |
-| Internationalization (i18n) | :globe_with_meridians: Globe With Meridians  |
-| Accessibility               | :wheelchair: Wheelchair                      |
-| Performance                 | :racehorse: Horse                            |
-| Cosmetic (style)            | :art: Artist Palette                         |
-| Tooling                     | :wrench: Wrench                              |
-| Tests (test)                | :rotating_light: Police Cars Revolving Light |
-| Deprecation                 | :hankey: Pile of Poo                         |
-| Removal                     | :wastebasket: Wastebasket                    |
-| Work In Progress (WIP)      | :construction:  Construction Sign            |
-| Revert (revert)             | :back: Back With Leftwards Arrow Above       |
-| Maintain (chore)            | -                                            |
+| Commit `<type>`                                    |
+| -------------------------------------------------- |
+| :tada: Initial Commit                              |
+| :bookmark: Version Tag                             |
+| :sparkles: New Feature (feat)                      |
+| :bug: Bugfix (fix)                                 |
+| :lock: Security Fix                                |
+| :card_index: Metadata                              |
+| :recycle: Refactoring (refactor)                   |
+| :books: Documentation (docs)                       |
+| :globe_with_meridians: Internationalization (i18n) |
+| :wheelchair: Accessibility                         |
+| :racehorse: Performance                            |
+| :art: Cosmetic (style)                             |
+| :wrench: Tooling                                   |
+| :rotating_light: Tests (test)                      |
+| :hankey: Deprecation                               |
+| :wastebasket: Removal                              |
+| :construction: Work In Progress (WIP)              |
+| :back: Revert (revert)                             |
+| :octocat: Maintain (chore)                         |
 
 #### Message `<body>`, `<subject>`
 
