@@ -95,3 +95,4 @@ git config --global core.excludesfile ~/.gitignore_global
 - https://chris.beams.io/posts/git-commit/
 - https://karma-runner.github.io/1.0/dev/git-commit-msg.html
 - https://github.com/dannyfritz/commit-message-emoji
+- https://conventionalcommits.org/
