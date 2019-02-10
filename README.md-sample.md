@@ -13,7 +13,7 @@ TODO: Write a project description
 - [Installation](#installation)
 - [Usage](#usage)
 - [Contributing](#contributing)
-- [Security Vulnerabilities]()
+- [Security Vulnerabilities](#security-vulnerabilities)
 - [License](#license)
  
 ## Installation
