@@ -2,6 +2,8 @@
 
 ---
 
+<img align="right" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ5pUoNwm-pv45RmxJLUMHYqP-Hn49etlc2yl3kF6OOOxfz2Tf">
+
 # Project Name
 
 [![Stack Share](http://img.shields.io/badge/tech-stack-0690fa.svg?style=flat)](https://stackshare.io/magnobiet/my-stack)
