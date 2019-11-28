@@ -2,12 +2,9 @@
 
 ---
 
-<img align="right" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ5pUoNwm-pv45RmxJLUMHYqP-Hn49etlc2yl3kF6OOOxfz2Tf">
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ5pUoNwm-pv45RmxJLUMHYqP-Hn49etlc2yl3kF6OOOxfz2Tf)
 
-# Project Name
-
-[![Stack Share](http://img.shields.io/badge/tech-stack-0690fa.svg?style=flat)](https://stackshare.io/magnobiet/my-stack)
-[![MIT Licence](https://img.shields.io/badge/licence-MIT-blue.svg)](https://magno.mit-license.org/)
+# Project Name &middot; [![Stack Share](http://img.shields.io/badge/tech-stack-0690fa.svg?style=flat)](https://stackshare.io/magnobiet/my-stack) [![MIT Licence](https://img.shields.io/badge/licence-MIT-blue.svg)](https://magno.mit-license.org/)
 
 [![Buy Me A Coffee](https://www.buymeacoffee.com/assets/img/custom_images/yellow_img.png)](https://buymeacoff.ee/magno)
 
