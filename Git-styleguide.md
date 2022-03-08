@@ -23,8 +23,6 @@
 
 `build`, `chore`, `ci`, `docs`, `feat`, `fix`, `perf`, `refactor`, `revert`, `style`, `test`
 
-https://github.com/conventional-changelog/commitlint/tree/master/@commitlint/config-conventional
-
 #### Message `<body>`, `<subject>`
 
 Uses the imperative, present tense: "change" not "changed" nor "changes".
@@ -76,3 +74,5 @@ git config --global core.excludesfile ~/.gitignore_global
 - https://karma-runner.github.io/1.0/dev/git-commit-msg.html
 - https://github.com/dannyfritz/commit-message-emoji
 - https://conventionalcommits.org/
+- https://gitmoji.dev/
+- https://github.com/conventional-changelog/commitlint/tree/master/@commitlint/config-conventional
