@@ -58,7 +58,7 @@ wget -c https://raw.githubusercontent.com/magnobiet/my-coding-style/master/.gitm
 git config --global commit.template ~/.gitmessage
 ```
 
-## Global .gitignore
+## Global `.gitignore`
 
 ```bash
 cd ~
