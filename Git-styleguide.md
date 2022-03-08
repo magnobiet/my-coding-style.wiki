@@ -21,35 +21,15 @@
 
 #### `<type>` values
 
-| Commit `<type>`                                    |
-| -------------------------------------------------- |
-| :tada: Initial Commit                              |
-| :bookmark: Version Tag                             |
-| :sparkles: New Feature (feat)                      |
-| :bug: Bugfix (fix)                                 |
-| :lock: Security Fix                                |
-| :card_index: Metadata                              |
-| :recycle: Refactoring (refactor)                   |
-| :books: Documentation (docs)                       |
-| :globe_with_meridians: Internationalization (i18n) |
-| :wheelchair: Accessibility                         |
-| :racehorse: Performance                            |
-| :art: Cosmetic (style)                             |
-| :wrench: Tooling                                   |
-| :rotating_light: Tests (test)                      |
-| :hankey: Deprecation                               |
-| :wastebasket: Removal                              |
-| :construction: Work In Progress (WIP)              |
-| :back: Revert (revert)                             |
-| :octocat: Maintain (chore)                         |
+`build`, `chore`, `ci`, `docs`, `feat`, `fix`, `perf`, `refactor`, `revert`, `style`, `test`
+
+https://github.com/conventional-changelog/commitlint/tree/master/@commitlint/config-conventional
 
 #### Message `<body>`, `<subject>`
 
 Uses the imperative, present tense: "change" not "changed" nor "changes".
 
 #### Message `<footer>`
-
-
 
 ##### Referencing issues
 
@@ -58,7 +38,7 @@ Uses the imperative, present tense: "change" not "changed" nor "changes".
 
 ## Generating `CHANGELOG.md`
 
-List of all subjects since last release
+List of all subjects since the last release
 
 ```bash
 git log <LAST_TAG> HEAD --pretty=format:%s
