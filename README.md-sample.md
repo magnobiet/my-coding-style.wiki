@@ -48,7 +48,7 @@ If you discover a security vulnerability within this project, please send an e-m
 
 ## License
 
-This package is licensed under the [MIT license](https://magno.mit-license.org/2020). Copyright © Magno Biét
+This package is licensed under the [MIT license](https://license.magnobiet.com/mit/2023). Copyright © Magno Biét
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
